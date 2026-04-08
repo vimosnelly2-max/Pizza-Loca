@@ -1,0 +1,372 @@
+/* CSS Document */
+body {
+ 
+    margin: 0;
+    font-family: Arial;
+    padding-top: 80px;
+	background:url(../imagenes/fondo.jpg);
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+	background:#666666;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+	color:#FFFFFF;
+}
+
+nav a {
+color:#FFFFFF;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* SECCIÓN */
+section {
+    padding: 20px;
+}
+
+/* INPUTS */
+input, select, textarea {
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+/* BOTONES */
+button {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+	background:#000000;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+background:#FF9900;
+    transform: scale(1.05);
+}
+
+/* MENSAJE */
+#mensaje {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.card {
+    width: 220px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+	background:#000000;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: auto;
+}
+/* CARRITO */
+.carrito {
+position:static;
+    right: 10;
+    top: 80px;
+    width: 350px;
+    background:#fff5f0;
+    height: 100%;
+    padding: 10px;
+	background-color:#FFCC66;
+}
+/* TIPOGRAFÍA SOLO DEL CARRITO */
+.carrito {
+    font-family: 'Poppins', sans-serif;
+	color:#000000;
+}
+
+/* TÍTULO DEL CARRITO */
+.carrito h3 {
+    font-size: 22px;
+    font-weight: 700;
+	color:#000000;
+    margin-bottom: 10px;
+}
+
+/* LISTA DE PRODUCTOS */
+#lista-carrito {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* CADA PRODUCTO */
+#lista-carrito li {
+    margin-bottom: 8px;
+}
+
+/* TOTAL */
+#total {
+    font-size: 18px;
+    font-weight: bold;
+	color:#000099;
+    margin-top: 10px;
+}
+
+/* BOTÓN */
+.carrito button {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+	background:#FF0000;
+}
+/* CONTENEDOR */
+.contenedor-pedido {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CUADROS */
+.box {
+    padding: 15px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* TÍTULOS */
+.box h3 {
+    color: #d62828;
+    margin-bottom: 10px;
+}
+
+/* INPUTS */
+.box input, .box select, .box textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+/* CONTENEDOR EN FILAS DE 4 */
+.contenedor-pedido {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+footer a {
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    font-weight: bold;
+}
+
+footer a:hover {
+color:#FF9933;
+}
+inicio .hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+}
+
+.inicio .hero h1 {
+    font-size: 35px;
+    color: #d62828;
+}
+
+.inicio .btn {
+    background: #f77f00;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* DESTACADOS */
+.inicio .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.inicio .card {
+    width: 200px;
+	background:#000000;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* BENEFICIOS */
+.inicio .beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* BOTÓN PEDIR */
+.inicio .btn-pedir {
+    background: #d62828;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* GALERÍA */
+.inicio .galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* SOLO NOSOTROS */
+.nosotros, .historia, .horarios, .contacto {
+    text-align: center;
+    padding: 25px;
+}
+
+/* GRID GENERAL */
+.mision-vision, .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CAJAS */
+.box, .card {
+background:#CCCCCC;
+    padding: 15px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* IMÁGENES EQUIPO */
+.equipo img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen-nosotros {
+    text-align: center;
+    margin: 20px;
+}
+
+.imagen-nosotros img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* FRASE */
+.frase {
+    text-align: center;
+    color: #d62828;
+    padding: 20px;
+}
+
+.inicio .galeria img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* UBICACIÓN */
+.inicio .ubicacion {
+    text-align: center;
+    padding: 20px;
+}
+/* CUADROS */
+.neon-box {
+background-image:url(../imagenes/cuadro.jpg);
+color:#FFFF00;
+    padding: 20px;
+    border-radius: 15px;
+}
+/* --- Estilo de neón para títulos importantes --- */
+.neon-title {
+color:#0066FF; /* Color del texto */
+  font-size: 30px; /* Ajusta según tu diseño */
+  font-weight: bold;
+  text-transform: uppercase; /* Opcional: todo mayúsculas */
+  text-align: center;
+  text-shadow:
+     0 0 5px #0ff,
+     0 0 10px #0ff,
+     0 0 20px #0ff,
+     0 0 40px #0ff,
+     0 0 80px #0ff;
+  animation: flicker 1.5s infinite alternate;
+}
+
+/* Animación para efecto parpadeo tipo neón */
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.4;
+  }
+.redes-sociales a {
+    margin: 10px;
+    display: inline-block;
+}
+
+.redes-sociales img {
+    transition: transform 0.3s;
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.2);
+}
+.redes-sociales img {
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+.redes-sociales img:hover {
+  transform: scale(1.2);
+}
+#mensaje {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.derecha {
+  float: right;
+  width: 200px;
+  margin-left: 15px;
+}

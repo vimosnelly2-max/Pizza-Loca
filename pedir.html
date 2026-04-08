@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Pedir</title>
+<link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+<header class="header">
+<div  class="logo">
+    <img src="imagenes/logo.jpg.png" class="logo-img">
+    <span>Pizza Loca</span>
+</div>
+<input type="text" id="buscador" placeholder="Buscar pizza...">
+
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="menu.html">Menú</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="pedir.html">Pedir</a>
+</nav>
+</header>
+
+<section class="contenedor-pedido">
+
+<div class="neon-box">
+<div class="box">
+<section>
+
+<h2>Tu pedido </h2>
+
+<ul id="lista-carrito"></ul>
+<p id="total"></p>
+
+<hr>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="box">
+<h3>Datos del cliente</h3>
+
+<input type="text" id="nombre" placeholder="Nombre completo">
+<br><br>
+
+<input type="text" id="direccion" placeholder="Dirección">
+<br><br>
+
+<input type="text" id="telefono" placeholder="Teléfono">
+<br><br>
+<hr>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="box">
+<h3>Entrega</h3>
+
+<select id="entrega">
+<option>Domicilio</option>
+<option>Retirar en local</option>
+</select>
+
+<hr>
+</div>
+</div>
+<div class="neon-box">
+<div class="box">
+<h3>Pago</h3>
+
+<select id="pago">
+<option>Efectivo</option>
+<option>Transferencia</option>
+<option>Tarjeta</option>
+</select>
+
+<hr>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="box">
+<h3>Notas</h3>
+
+<textarea placeholder="Sin cebolla, extra queso..."></textarea>
+
+<hr>
+</div>
+</div>
+<div class="neon-box">
+<div class="box">
+<h3>Resumen</h3>
+<p>Tiempo estimado: 30 min</p>
+<p>Envío: $2</p>
+
+<hr>
+</div>
+</div>
+<div class="neon-box">
+<div class="box">
+<center>
+<button onclick="vaciarCarrito()">Cancelar pedido </button>
+<button onclick="confirmarPedido()">Confirmar pedido </button>
+</center>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="box">
+<p id="mensaje"></p>
+</div>
+</div>
+</section>
+</section>
+
+
+<footer>
+<p>Síguenos en redes</p>
+
+<div class="redes-sociales">
+   <a href="https://www.facebook.com/nellyaxrt" target="_blank">
+    <img src="imagenes/facebook.jpg"width="40">
+  </a>
+  <a href="https://www.instagram.com/nellyaxrt" target="_blank">
+     <img src="imagenes/ig.jpg" width="40">
+  </a>
+  <a href="https://www.tiktok.com/@nelly.mx2" target="_blank">
+   <img src="imagenes/tiktok.jpg" width="40">
+  </a>
+  <a href="https://wa.me/593989826930" target="_blank">
+    <img src="imagenes/whatsapp.jpg"width="40">
+  </a>
+</div>
+</footer>
+
+<script src="javascrip/js.js"></script>
+</body>
+</html>

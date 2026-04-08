@@ -1,0 +1,129 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Menú</title>
+<link rel="stylesheet" href="css/css.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+<div  class="logo">
+    <img src="imagenes/logo.jpg.png" class="logo-img">
+    <span>Pizza Loca</span>
+</div>
+<input type="text" id="buscador" placeholder="Buscar pizza...">
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="menu.html">Menú</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="pedir.html">Pedir</a>
+</nav>
+</header>
+
+
+<div class="cards">
+<div class="neon-box">
+<div class="card">
+<img src="imagenes/peperoni.jpg" />
+<h3>Pizza Pepperoni</h3>
+<p>$8</p>
+<button onclick="agregar('Pepperoni',8)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="imagenes/hawaiana.jpeg" />
+<h3>Pizza Hawaiana</h3>
+<p>$9</p>
+<button onclick="agregar('Hawaiana',9)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="imagenes/mixta.jpeg" />
+<h3>Pizza Mixta</h3>
+<p>$10</p>
+<button onclick="agregar('Mixta',10)">Agregar</button>
+</div>
+
+
+<div class="card">
+<img src="imagenes/vegetariana.jpeg" />
+<h3>Pizza Vegetariana</h3>
+<p>$7</p>
+<button onclick="agregar('Vegetariana',7)">Agregar</button>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="card">
+<img src="imagenes/nutella.jpg" />
+<h3>Pizza Nutella</h3>
+<p>$7</p>
+<button onclick="agregar('nutella',7)">Agregar</button>
+</div>
+
+<div class="card">
+<img src="imagenes/pizza_baby.jpeg" />
+<h3>Pizza baby</h3>
+<p>$5</p>
+<button onclick="agregar('Pizza_baby',5)">Agregar</button>
+</div>
+<div class="card">
+<img src="imagenes/marisco.jpg"/>
+<h3>Pizza Mariscos</h3>
+<p>$8</p>
+<button onclick="agregar('mariscos',8)">Agregar</button>
+</div>
+<div class="card">
+<img src="imagenes/familiar.jpeg" />
+<h3>Ofertas Familiares</h3>
+<p> Por la compra de una pizza familiar + una botella de vino resivira gratis  una bebida enataa</p> 
+<p>$18</p>
+<button onclick="agregar(' ofertas',18)">Agregar</button>
+</div>
+</div>
+
+<div class="neon-box">
+<div class="card">
+<img src="imagenes/personal.jpeg"/>
+<h3>Pizza Personal</h3>
+<p>Pizza personal recibira 2 vasos de bebida</p> 
+<p>$2</p>
+<button onclick="agregar(' personal',18)">Agregar</button>
+</div>
+</div>
+</div>
+
+<center>
+<aside class="carrito">
+<h3>Carrito</h3>
+<ul id="lista-carrito"></ul>
+<p id="total"></p>
+</aside>
+</center>
+<br />
+
+<footer>
+<p>Síguenos en redes</p>
+
+<div class="redes-sociales">
+ <a href="https://www.facebook.com/nellyaxrt" target="_blank">
+    <img src="imagenes/facebook.jpg"width="40">
+  </a>
+  <a href="https://www.instagram.com/nellyaxrt" target="_blank">
+     <img src="imagenes/ig.jpg" width="40">
+  </a>
+  <a href="https://www.tiktok.com/@nelly.mx2" target="_blank">
+   <img src="imagenes/tiktok.jpg" width="40">
+  </a>
+  <a href="https://wa.me/593989826930" target="_blank">
+    <img src="imagenes/whatsapp.jpg"width="40">
+  </a>
+</div>
+</footer>
+
+<script src="javascrip/js.js"> </script>
+</body>
+</html>
